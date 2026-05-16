@@ -1,0 +1,115 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  overflow:hidden;
+  background:#111;
+  font-family:Arial;
+}
+
+.gameArea{
+  width:400px;
+  height:100vh;
+
+  background-image:url("road.jpg");
+  background-size:cover;
+  background-position:center;
+
+  margin:auto;
+  position:relative;
+  overflow:hidden;
+
+  border-left:5px solid white;
+  border-right:5px solid white;
+}
+
+.car{
+  width:50px;
+  height:100px;
+
+  background-image:url("car\ .png");
+  background-size:cover;
+  background-position:center;
+
+  position:absolute;
+  bottom:20px;
+  left:175px;
+}
+
+.enemy{
+  width:50px;
+  height:100px;
+
+  background-image:url("enemy\ .png");
+  background-size:cover;
+  background-position:center;
+
+  position:absolute;
+}
+
+.line{
+  width:10px;
+  height:100px;
+  background:white;
+
+  position:absolute;
+  left:195px;
+}
+
+.line1{
+  top:0;
+}
+
+.line2{
+  top:200px;
+}
+
+.line3{
+  top:400px;
+}
+
+.score{
+  position:absolute;
+  top:20px;
+  left:20px;
+
+  color:white;
+
+  z-index:1000;
+}
+
+.controls{
+  position:fixed;
+  bottom:20px;
+  width:100%;
+
+  display:flex;
+  justify-content:space-between;
+
+  padding:20px;
+}
+
+.controls button{
+  width:100px;
+  height:60px;
+
+  font-size:30px;
+
+  border:none;
+  border-radius:10px;
+
+  cursor:pointer;
+}
+nitro{
+
+  box-shadow:
+  0 0 20px cyan,
+  0 0 40px cyan,
+  0 0 60px cyan;
+
+  transform:scale(1.1);
+
+}
